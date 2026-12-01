@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Licencias y créditos · Rawelier</title>
+<meta name="description" content="El material de terceros que usa Rawelier, con sus autores y licencias: la base de datos de objetivos Lensfun (CC BY-SA 3.0), los datos de lente de la cámara y los frameworks de Apple.">
+<meta name="theme-color" content="#0c0c0d">
+<meta property="og:title" content="Licencias y créditos · Rawelier">
+<meta property="og:description" content="El material de terceros que usa Rawelier, con sus autores y licencias: la base de datos de objetivos Lensfun (CC BY-SA 3.0), los datos de lente de la cámara y los frameworks de Apple.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://rawelier.com/es/licenses.html">
+<link rel="alternate" hreflang="en" href="https://rawelier.com/licenses.html">
+<link rel="alternate" hreflang="es" href="https://rawelier.com/es/licenses.html">
+<meta property="og:url" content="https://rawelier.com/es/licenses.html">
+<meta property="og:image" content="https://rawelier.com/assets/icon-512.png">
+<link rel="icon" type="image/png" href="../assets/icon-180.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="../assets/icon-180.png" alt="" width="30" height="30">Rawelier</a>
+<nav class="nav" aria-label="Rawelier"><a href="support.html">Ayuda</a><a href="lens-profiles.html">Perfiles de objetivo</a><a href="licenses.html" aria-current="page">Licencias</a></nav>
+<a class="lang" href="../licenses.html" lang="en" hreflang="en">English</a>
+</div></header>
+<main id="main">
+<article class="doc"><div class="wrap">
+<p class="k">Licencias</p>
+<h1>Licencias y créditos</h1>
+<p class="stamp">Última actualización: 1 de diciembre de 2026</p>
+
+<div class="summary"><p>Rawelier está hecha con los frameworks que vienen con iOS y con un conjunto de datos abiertos: los perfiles de objetivo del proyecto Lensfun. Esta página dice qué es cada cosa, quién la hizo y con qué licencia se usa.</p></div>
+
+<h2>1. Perfiles de objetivo: la base de datos Lensfun</h2>
+<p>Para corregir la distorsión y el viñeteo de los objetivos, Rawelier lleva una tabla de perfiles que es una adaptación de la <b>base de datos de objetivos de Lensfun</b>.</p>
+<div class="tablewrap"><table>
+<tr><th>Obra</th><td>Base de datos de objetivos de Lensfun (<code>data/db</code>), copia <code>37238fcef563196fb798f6151cb9023968b26c40</code> del 17 de noviembre de 2026</td></tr>
+<tr><th>Autores</th><td>El proyecto Lensfun y sus colaboradores</td></tr>
+<tr><th>Fuente</th><td><a href="https://lensfun.github.io" rel="noopener">lensfun.github.io</a> · <a href="https://github.com/lensfun/lensfun/tree/37238fcef563196fb798f6151cb9023968b26c40/data/db" rel="noopener">la copia exacta utilizada</a></td></tr>
+<tr><th>Licencia</th><td><a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" rel="noopener">Creative Commons Reconocimiento-CompartirIgual 3.0 Unported (CC BY-SA 3.0)</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/legalcode" rel="noopener">texto legal</a></td></tr>
+<tr><th>Cambios</th><td>Convertida del XML de Lensfun a una tabla de texto compacta y reducida a los datos que usa la app. La lista completa está en la <a href="lens-profiles.html#changes">página de perfiles de objetivo</a>.</td></tr>
+</table></div>
+<p>La licencia pide dos cosas, y así las cumple Rawelier:</p>
+<ul>
+<li><b>Reconocimiento.</b> La app cita a Lensfun en Información › Créditos, y esta página lo hace aquí.</li>
+<li><b>Compartir igual.</b> La tabla adaptada se publica con la misma licencia, CC BY-SA 3.0, exactamente como la lleva la app. Puedes descargarla en la <a href="lens-profiles.html">página de perfiles de objetivo</a>, y eres libre de copiarla, compartirla y adaptarla con esa licencia.</li>
+</ul>
+<p>La condición de compartir igual se aplica a los datos de objetivos y a sus adaptaciones. El resto de la app es una obra aparte y no queda cubierto por esa licencia. Lensfun y sus colaboradores no respaldan Rawelier, y los datos se ofrecen tal cual, sin garantía de ningún tipo.</p>
+
+<h2>2. Datos de lente escritos por la cámara</h2>
+<p>Las cámaras Sony escriben sus propios datos de corrección de lente dentro de cada RAW. Cuando la base de datos Lensfun no tiene perfil de un objetivo, Rawelier lee esos datos de tu propio archivo, en tu dispositivo, y los usa para corregir la distorsión y el viñeteo. La app no incluye ni distribuye nada del fabricante de la cámara: los datos vienen con tu foto y se quedan con ella.</p>
+
+<h2>3. Frameworks de Apple</h2>
+<p>Rawelier está escrita con los frameworks que forman parte de iOS y iPadOS, entre ellos SwiftUI, Core Image, Metal, Image I/O y SQLite. Los RAW los decodifica el motor RAW de Apple que lleva el sistema. No se redistribuyen con la app: ya están en tu dispositivo, con las condiciones de licencia de Apple.</p>
+
+<h2>4. Otro código</h2>
+<p>Rawelier no incluye ninguna otra biblioteca, SDK ni paquete de terceros. No contiene componentes de publicidad ni de analíticas.</p>
+
+<h2>5. Perfiles de color</h2>
+<p>El perfil de color incrustado en las imágenes exportadas es el perfil estándar que proporciona el sistema en el momento de exportar. Rawelier no incluye perfiles, ajustes preestablecidos ni tablas de color de otros programas de fotografía.</p>
+
+<h2>6. Marcas</h2>
+<p>Apple, iPhone, iPad, iOS, iPadOS, App Store y TestFlight son marcas de Apple Inc. Sony, Canon, Nikon, Fujifilm, Panasonic, OM System, Olympus, Pentax, Leica y los demás nombres de cámaras y objetivos que aparecen en la app o en esta web son marcas de sus propietarios. Se usan sólo para describir la compatibilidad. Ninguna de estas empresas patrocina ni respalda Rawelier.</p>
+
+<h2>7. La propia Rawelier</h2>
+<p>La app Rawelier, su nombre, su icono y su diseño son © Juan Diego Santano Ávila. Todos los derechos reservados, salvo el material de terceros recogido en esta página, que conserva su propia licencia.</p>
+
+<h2>8. Dudas</h2>
+<p>Si crees que algo de esta página está acreditado de forma incorrecta o incompleta, escribe a <a href="mailto:info@rawelier.com">info@rawelier.com</a> y se corregirá.</p>
+</div></article>
+
+</main>
+<footer><div class="wrap">
+<div class="cols"><div><b style="color:var(--ink)">Rawelier</b> · The art of RAW.<br>Hecha por un fotógrafo.</div>
+<div class="links"><a href="support.html">Ayuda</a><a href="privacy.html">Privacidad</a><a href="terms.html">Condiciones</a><a href="legal.html">Aviso legal</a><a href="licenses.html">Licencias</a><a href="lens-profiles.html">Perfiles de objetivo</a></div></div>
+<p class="fine">Rawelier es una app independiente. Apple, iPhone, iPad, iOS, App Store y TestFlight son marcas de Apple Inc. Los nombres de cámaras y objetivos son marcas de sus propietarios y se usan sólo para describir la compatibilidad; ninguno de ellos respalda Rawelier. Este sitio no usa cookies, ni analíticas, ni recursos de terceros.</p>
+<p class="fine">© 2026 Juan Diego Santano Ávila</p>
+</div></footer>
+</body>
+</html>

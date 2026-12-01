@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfiles de objetivo · Rawelier</title>
+<meta name="description" content="Descarga los perfiles de objetivo que usa Rawelier para corregir la distorsión y el viñeteo: una adaptación de la base de datos Lensfun, compartida con licencia CC BY-SA 3.0.">
+<meta name="theme-color" content="#0c0c0d">
+<meta property="og:title" content="Perfiles de objetivo · Rawelier">
+<meta property="og:description" content="Descarga los perfiles de objetivo que usa Rawelier para corregir la distorsión y el viñeteo: una adaptación de la base de datos Lensfun, compartida con licencia CC BY-SA 3.0.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://rawelier.com/es/lens-profiles.html">
+<link rel="alternate" hreflang="en" href="https://rawelier.com/lens-profiles.html">
+<link rel="alternate" hreflang="es" href="https://rawelier.com/es/lens-profiles.html">
+<meta property="og:url" content="https://rawelier.com/es/lens-profiles.html">
+<meta property="og:image" content="https://rawelier.com/assets/icon-512.png">
+<link rel="icon" type="image/png" href="../assets/icon-180.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="../assets/icon-180.png" alt="" width="30" height="30">Rawelier</a>
+<nav class="nav" aria-label="Rawelier"><a href="support.html">Ayuda</a><a href="lens-profiles.html" aria-current="page">Perfiles de objetivo</a><a href="licenses.html">Licencias</a></nav>
+<a class="lang" href="../lens-profiles.html" lang="en" hreflang="en">English</a>
+</div></header>
+<main id="main">
+<article class="doc"><div class="wrap">
+<p class="k">Perfiles de objetivo</p>
+<h1>Los perfiles de objetivo que usa Rawelier</h1>
+<p class="stamp">Última actualización: 1 de diciembre de 2026</p>
+
+<div class="summary"><p>Rawelier corrige la distorsión y el viñeteo con perfiles adaptados de la <b>base de datos de objetivos de Lensfun</b>, hecha por el proyecto Lensfun y por las muchas personas que le han aportado calibraciones. La base de datos de Lensfun tiene licencia <b>CC BY-SA 3.0</b>, y esta adaptación también. Se publica aquí entera, exactamente como la lleva la app.</p></div>
+
+<h2>Descarga</h2>
+<div class="downloads">
+<a href="../lens-profiles/rawelier-lens-profiles.zip" download>rawelier-lens-profiles.zip <span>Todo lo de abajo en un archivo · 333 KB</span></a>
+<a href="../lens-profiles/rawelier-lens-profiles.txt">rawelier-lens-profiles.txt <span>Los perfiles, byte a byte como en la app · 1,08 MB</span></a>
+<a href="../lens-profiles/README.md">README.md <span>Origen, cambios y formato</span></a>
+<a href="../lens-profiles/LICENSE.md">LICENSE.md <span>Reconocimiento y licencia</span></a>
+<a href="../lens-profiles/SHA256SUMS">SHA256SUMS <span>Huellas de los archivos</span></a>
+</div>
+<p>SHA-256 de <code>rawelier-lens-profiles.txt</code>:<br><code>7d21af2839f8c9ac7bc9bbfae26dc6f4e0db81acb3ea7905b7ccecbdd55983e9</code></p>
+
+<h2>Qué contiene</h2>
+<div class="tablewrap"><table>
+<tr><th>Objetivos</th><td>1.574</td></tr>
+<tr><th>Cámaras</th><td>1.059</td></tr>
+<tr><th>Monturas</th><td>52</td></tr>
+<tr><th>Entradas de distorsión</th><td>6.500</td></tr>
+<tr><th>Entradas de viñeteo</th><td>19.040</td></tr>
+</table></div>
+
+<h2>Origen y licencia</h2>
+<ul>
+<li><b>Obra:</b> base de datos de objetivos de Lensfun (<code>data/db</code>), copia <code>37238fcef563196fb798f6151cb9023968b26c40</code> del 17 de noviembre de 2026.</li>
+<li><b>Fuente:</b> <a href="https://github.com/lensfun/lensfun/tree/37238fcef563196fb798f6151cb9023968b26c40/data/db" rel="noopener">github.com/lensfun/lensfun</a> · <a href="https://lensfun.github.io" rel="noopener">lensfun.github.io</a></li>
+<li><b>Autores:</b> el proyecto Lensfun y sus colaboradores.</li>
+<li><b>Licencia:</b> <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" rel="noopener">Creative Commons Reconocimiento-CompartirIgual 3.0 Unported</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/legalcode" rel="noopener">texto legal</a>).</li>
+</ul>
+<p>Puedes copiar, compartir y adaptar esta tabla, también con fines comerciales, siempre que cites a Lensfun y a sus colaboradores, digas qué has cambiado, enlaces la licencia y compartas tu adaptación con la misma licencia.</p>
+<p>Lensfun y sus colaboradores no respaldan Rawelier ni ningún uso de esta adaptación. Los datos se ofrecen tal cual, sin garantía de ningún tipo. La base de datos completa y al día, y la biblioteca que la aplica, están en <a href="https://lensfun.github.io" rel="noopener">Lensfun</a>.</p>
+
+<h2 id="changes">Qué se cambió respecto a Lensfun</h2>
+<ul>
+<li>Los archivos XML se convirtieron al formato de texto compacto que se describe abajo.</li>
+<li>Se conservó sólo lo que usa la app: las monturas y sus monturas compatibles; las cámaras con factor de recorte; y los objetivos con calibración de distorsión (<code>ptlens</code>, <code>poly3</code> o <code>poly5</code>) o de viñeteo (<code>pa</code>). Lo demás se dejó fuera, por ejemplo las calibraciones de aberración cromática (TCA) y de recorte, el tipo de objetivo y los objetivos sin esas calibraciones.</li>
+<li>La distorsión <code>poly3</code> se escribe en la forma <code>ptlens</code>, como a = 0, b = k1, c = 0 (el mismo polinomio).</li>
+<li>Las entradas de viñeteo de una misma focal y abertura cuyos coeficientes son iguales a todas las distancias se escriben una sola vez, con distancia 1000.</li>
+<li>Los números se escriben con 7 cifras significativas como máximo. A un objetivo sin factor de recorte se le pone 1 y a uno sin relación de aspecto, 1,5; una relación de aspecto como 3:2 se escribe en decimal.</li>
+<li>En los nombres, las tabulaciones pasaron a ser espacios, varios espacios seguidos pasaron a ser uno y <code>|</code> pasó a ser <code>/</code> (<code>|</code> separa nombres alternativos).</li>
+</ul>
+
+<h2>Formato de cada línea</h2>
+<p>Texto UTF-8, un registro por línea, con los campos separados por tabulaciones. Los registros <code>D</code>, <code>P</code> y <code>V</code> pertenecen al registro <code>L</code> que tienen encima.</p>
+<div class="tablewrap"><table>
+<tr><th>Registro</th><th>Campos</th></tr>
+<tr><td><code>M</code></td><td>nombre de la montura, monturas compatibles separadas por <code>|</code></td></tr>
+<tr><td><code>C</code></td><td>fabricante de la cámara, modelos separados por <code>|</code>, montura, factor de recorte</td></tr>
+<tr><td><code>L</code></td><td>fabricante del objetivo, modelos separados por <code>|</code>, monturas separadas por <code>|</code>, factor de recorte de la calibración, relación de aspecto de la calibración</td></tr>
+<tr><td><code>D</code></td><td>focal (mm), a, b, c: distorsión <code>ptlens</code> de Lensfun</td></tr>
+<tr><td><code>P</code></td><td>focal (mm), k1, k2: distorsión <code>poly5</code> de Lensfun</td></tr>
+<tr><td><code>V</code></td><td>focal (mm), abertura (número f), distancia (m), k1, k2, k3: viñeteo <code>pa</code> de Lensfun</td></tr>
+</table></div>
+<p>Los coeficientes son los de Lensfun, con su misma normalización y significado:</p>
+<ul>
+<li><code>ptlens</code>: R<sub>d</sub> = a R<sub>u</sub>⁴ + b R<sub>u</sub>³ + c R<sub>u</sub>² + (1 − a − b − c) R<sub>u</sub>, con R = 1 en la mitad del lado corto del fotograma de la calibración;</li>
+<li><code>poly5</code>: R<sub>d</sub> = R<sub>u</sub> (1 + k1 R<sub>u</sub>² + k2 R<sub>u</sub>⁴), con la misma normalización;</li>
+<li><code>pa</code>: C<sub>d</sub> = C<sub>s</sub> (1 + k1 r² + k2 r⁴ + k3 r⁶), con r = 1 en la esquina del fotograma de la calibración.</li>
+</ul>
+<p>Ejemplo: un objetivo del archivo, con la primera de sus entradas de distorsión y de viñeteo.</p>
+<pre><code>L	Sony	E 16mm f/2.8	Sony E	1.534	1.5
+D	16	0.01701	-0.02563	-0.0052
+V	16	2.8	0.25	-1.8891	1.7993	-0.7326</code></pre>
+
+<h2>Si falta tu objetivo</h2>
+<p>Los perfiles salen de calibraciones que personas voluntarias aportan a Lensfun. Si tu objetivo no está, puedes <a href="https://lensfun.github.io/calibration/" rel="noopener">aportar una calibración a Lensfun</a>, que sirve a todos los programas que usan la base de datos. También puedes decirnos cuál es en <a href="mailto:info@rawelier.com">info@rawelier.com</a>. En cámaras Sony, Rawelier puede usar los datos de corrección que la cámara escribió en el RAW cuando no hay perfil.</p>
+</div></article>
+
+</main>
+<footer><div class="wrap">
+<div class="cols"><div><b style="color:var(--ink)">Rawelier</b> · The art of RAW.<br>Hecha por un fotógrafo.</div>
+<div class="links"><a href="support.html">Ayuda</a><a href="privacy.html">Privacidad</a><a href="terms.html">Condiciones</a><a href="legal.html">Aviso legal</a><a href="licenses.html">Licencias</a><a href="lens-profiles.html">Perfiles de objetivo</a></div></div>
+<p class="fine">Rawelier es una app independiente. Apple, iPhone, iPad, iOS, App Store y TestFlight son marcas de Apple Inc. Los nombres de cámaras y objetivos son marcas de sus propietarios y se usan sólo para describir la compatibilidad; ninguno de ellos respalda Rawelier. Este sitio no usa cookies, ni analíticas, ni recursos de terceros.</p>
+<p class="fine">© 2026 Juan Diego Santano Ávila</p>
+</div></footer>
+</body>
+</html>

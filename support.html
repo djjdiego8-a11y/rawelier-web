@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Rawelier</title>
+<meta name="description" content="Help with Rawelier: supported cameras and formats, how to report a problem, known limitations and common questions.">
+<meta name="theme-color" content="#0c0c0d">
+<meta property="og:title" content="Support · Rawelier">
+<meta property="og:description" content="Help with Rawelier: supported cameras and formats, how to report a problem, known limitations and common questions.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://rawelier.com/support.html">
+<link rel="alternate" hreflang="en" href="https://rawelier.com/support.html">
+<link rel="alternate" hreflang="es" href="https://rawelier.com/es/support.html">
+<meta property="og:url" content="https://rawelier.com/support.html">
+<meta property="og:image" content="https://rawelier.com/assets/icon-512.png">
+<link rel="icon" type="image/png" href="assets/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="assets/icon-180.png" alt="" width="30" height="30">Rawelier</a>
+<nav class="nav" aria-label="Rawelier"><a href="support.html" aria-current="page">Support</a><a href="lens-profiles.html">Lens profiles</a><a href="licenses.html">Licenses</a></nav>
+<a class="lang" href="es/support.html" lang="es" hreflang="es">Español</a>
+</div></header>
+<main id="main">
+<article class="doc"><div class="wrap">
+<p class="k">Support</p>
+<h1>Support</h1>
+<p class="stamp">Last updated: December 1, 2026</p>
+
+<div class="summary"><p>Questions, problems or a camera that does not open? Write to <a href="mailto:info@rawelier.com">info@rawelier.com</a>. A person reads every message.</p></div>
+
+<h2>Requirements</h2>
+<ul>
+<li>iPhone or iPad with iOS or iPadOS 17 or later.</li>
+<li>The app is in English and Spanish, and follows the language of your device.</li>
+</ul>
+
+<h2 id="cameras">Supported cameras and formats</h2>
+<p>Rawelier decodes RAW files with the RAW engine built into iOS, so it opens the cameras that your version of iOS supports. Apple adds new cameras with system updates, which means a very recent model may need a newer iOS before its files open.</p>
+<div class="tablewrap"><table>
+<tr><th>Format</th><th>Cameras</th></tr>
+<tr><td><code>ARW</code></td><td>Sony</td></tr>
+<tr><td><code>CR2</code>, <code>CR3</code></td><td>Canon</td></tr>
+<tr><td><code>NEF</code></td><td>Nikon</td></tr>
+<tr><td><code>RAF</code></td><td>Fujifilm</td></tr>
+<tr><td><code>ORF</code></td><td>Olympus and OM System</td></tr>
+<tr><td><code>RW2</code></td><td>Panasonic</td></tr>
+<tr><td><code>PEF</code></td><td>Pentax</td></tr>
+<tr><td><code>DNG</code></td><td>Leica, Ricoh, DJI, Apple ProRAW and other cameras that write DNG</td></tr>
+</table></div>
+<p>Not supported at the moment: Sigma <code>X3F</code>, Hasselblad <code>3FR</code> and <code>FFF</code>, Phase One <code>IIQ</code> and Samsung <code>SRW</code>. Some compressed RAW modes of certain cameras may also fail to open.</p>
+<p>Most of our own testing has been done with Sony cameras. If a file from your camera does not open, or opens with the wrong color, size or rotation, please tell us the camera model and, if you can, send the file.</p>
+
+<h2>How to report a problem</h2>
+<ol>
+<li><b>In the beta:</b> with the app open, take a screenshot and choose "Share Beta Feedback", or write from the TestFlight app.</li>
+<li><b>By email:</b> write to <a href="mailto:info@rawelier.com">info@rawelier.com</a>.</li>
+</ol>
+<p>It helps a lot to know your device, your camera and lens, what you were doing and whether it happens again. You can also attach the diagnostic log: in the Files app, open On My iPhone › Rawelier and share <code>diagnostics.jsonl</code>. It contains timings, memory and errors, and no photos.</p>
+
+<h2>Known limitations of the beta</h2>
+<ul>
+<li><b>Night photos.</b> With Whites above +50 or Highlights raised a lot, the lights do not look as natural as in other photos.</li>
+<li><b>100% view.</b> Moving Exposure or White balance at 100% takes a few seconds to show, and about a second in the normal view. Every other adjustment is immediate.</li>
+<li><b>Export in the background.</b> Export does not continue if you leave the app: keep it open until it finishes. The app tells you.</li>
+<li><b>iPad.</b> Not yet tested on every iPad model. Anything misplaced or slow is worth telling us.</li>
+<li><b>Video.</b> Rawelier edits RAW files and developed photos only.</li>
+</ul>
+
+<h2>Common questions</h2>
+<details><summary>Does Rawelier change my original files?</summary><p>No. It keeps a copy of the original inside the app and stores your edits separately. You can always go back to the photo as it came out of the camera.</p></details>
+<details><summary>Where are my exported photos?</summary><p>In the app's folder, which you can see in the Files app under On My iPhone › Rawelier. From the share sheet you can also save an export to Photos or send it to another app.</p></details>
+<details><summary>Do I need an account or an internet connection?</summary><p>No. The app has no accounts and does not connect to the internet. See the <a href="privacy.html">privacy policy</a>.</p></details>
+<details><summary>How do I get photos from my camera into Rawelier?</summary><p>Import from Photos or from Files. If your camera has its own transfer app, save the RAW files from it to Photos or Files first, then import them.</p></details>
+<details><summary>My lens does not appear in Lens correction.</summary><p>The profiles come from the open Lensfun database, and not every lens has been calibrated. On Sony cameras the app uses the data the camera wrote in the RAW when there is no profile. See <a href="lens-profiles.html">Lens profiles</a>, and tell us which lens you use.</p></details>
+<details><summary>How do I delete everything the app has stored?</summary><p>Delete photos from the app's library, or delete the app: everything it stored goes with it. Photos you saved or shared elsewhere stay where you put them.</p></details>
+<details><summary>When is Rawelier coming out?</summary><p>January 2027, for iPhone and iPad.</p></details>
+
+<h2>Contact</h2>
+<p><a href="mailto:info@rawelier.com">info@rawelier.com</a></p>
+</div></article>
+
+</main>
+<footer><div class="wrap">
+<div class="cols"><div><b style="color:var(--ink)">Rawelier</b> · The art of RAW.<br>Made by a photographer.</div>
+<div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="legal.html">Legal notice</a><a href="licenses.html">Licenses</a><a href="lens-profiles.html">Lens profiles</a></div></div>
+<p class="fine">Rawelier is an independent app. Apple, iPhone, iPad, iOS, App Store and TestFlight are trademarks of Apple Inc. Camera and lens names are trademarks of their owners and are used only to describe compatibility; none of them endorses Rawelier. This site uses no cookies, no analytics and no third-party resources.</p>
+<p class="fine">© 2026 Juan Diego Santano Ávila</p>
+</div></footer>
+</body>
+</html>
