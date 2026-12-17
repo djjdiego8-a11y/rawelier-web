@@ -62,7 +62,7 @@ h3 { font-size: 19px; line-height: 1.3; letter-spacing: -0.012em; }
 .opening .terms { color: var(--secondary); font-size: 15px; margin-top: 10px; }
 .opening .act { justify-self: end; }
 
-.reveal { --pos: 50; position: relative; overflow: hidden; background: #222; aspect-ratio: 16 / 9; touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.reveal { --pos: 36; position: relative; overflow: hidden; background: #222; aspect-ratio: 16 / 9; touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .reveal .ed, .reveal .raw { position: absolute; inset: 0; }
 .reveal img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; -webkit-user-drag: none; }
 .reveal .raw { clip-path: inset(0 calc(100% - var(--pos) * 1%) 0 0); }
