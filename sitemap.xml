@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://rawelier.com/</loc><lastmod>2026-12-26</lastmod>
+<url><loc>https://rawelier.com/</loc><lastmod>2026-12-27</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://rawelier.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://rawelier.com/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://rawelier.com/"/>
 </url>
-<url><loc>https://rawelier.com/es/</loc><lastmod>2026-12-26</lastmod>
+<url><loc>https://rawelier.com/es/</loc><lastmod>2026-12-27</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://rawelier.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://rawelier.com/es/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://rawelier.com/"/>
@@ -80,12 +80,12 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://rawelier.com/es/updates.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://rawelier.com/updates.html"/>
 </url>
-<url><loc>https://rawelier.com/blog/</loc><lastmod>2026-12-14</lastmod>
+<url><loc>https://rawelier.com/blog/</loc><lastmod>2026-12-27</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://rawelier.com/blog/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://rawelier.com/es/blog/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://rawelier.com/blog/"/>
 </url>
-<url><loc>https://rawelier.com/es/blog/</loc><lastmod>2026-12-14</lastmod>
+<url><loc>https://rawelier.com/es/blog/</loc><lastmod>2026-12-27</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://rawelier.com/blog/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://rawelier.com/es/blog/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://rawelier.com/blog/"/>
@@ -109,6 +109,16 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://rawelier.com/blog/edit-sunset-photos-raw/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://rawelier.com/es/blog/editar-fotos-de-atardecer-raw/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://rawelier.com/blog/edit-sunset-photos-raw/"/>
+</url>
+<url><loc>https://rawelier.com/blog/remove-purple-green-fringes-macro/</loc><lastmod>2026-12-27</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://rawelier.com/blog/remove-purple-green-fringes-macro/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://rawelier.com/es/blog/quitar-franjas-moradas-verdes-macro/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://rawelier.com/blog/remove-purple-green-fringes-macro/"/>
+</url>
+<url><loc>https://rawelier.com/es/blog/quitar-franjas-moradas-verdes-macro/</loc><lastmod>2026-12-27</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://rawelier.com/blog/remove-purple-green-fringes-macro/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://rawelier.com/es/blog/quitar-franjas-moradas-verdes-macro/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://rawelier.com/blog/remove-purple-green-fringes-macro/"/>
 </url>
 <url><loc>https://rawelier.com/blog/why-raw-photos-look-flat/</loc><lastmod>2026-12-08</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://rawelier.com/blog/why-raw-photos-look-flat/"/>

@@ -5,9 +5,17 @@
 <link rel="self" type="application/atom+xml" href="https://rawelier.com/blog/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://rawelier.com/blog/"/>
 <id>https://rawelier.com/blog/</id>
-<updated>2026-12-14T00:00:00Z</updated>
+<updated>2026-12-27T00:00:00Z</updated>
 <author><name>Juan Diego Santano Ávila</name></author>
 <icon>https://rawelier.com/assets/icon-180.png</icon>
+<entry>
+<title>How to remove purple and green fringes from macro photos</title>
+<link rel="alternate" type="text/html" href="https://rawelier.com/blog/remove-purple-green-fringes-macro/"/>
+<id>https://rawelier.com/blog/remove-purple-green-fringes-macro/</id>
+<published>2026-12-27T00:00:00Z</published>
+<updated>2026-12-27T00:00:00Z</updated>
+<summary>Purple and green lines along bright edges come from the lens, not from your editing. How to tell the two kinds apart, remove them, and avoid them next time.</summary>
+</entry>
 <entry>
 <title>Sunset photos in RAW: protect the sky, lift the shadows</title>
 <link rel="alternate" type="text/html" href="https://rawelier.com/blog/edit-sunset-photos-raw/"/>
